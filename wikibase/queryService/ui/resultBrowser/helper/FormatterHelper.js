@@ -274,7 +274,8 @@ wikibase.queryService.ui.resultBrowser.helper.FormatterHelper = ( function ( $, 
 	 */
 	SELF.prototype.isEntityUri = function ( uri ) {
 		return typeof uri === 'string'
-			&& /\/entity\/(Q|P|L|M)[0-9]+$/.test( uri );
+			/*&& /\/entity\/(Q|P|L|M)[0-9]+$/.test( uri )*/
+			&& /^http:\/\/(id\.loc\.gov|example\.org)/.test( uri );
 	};
 
 	/**
